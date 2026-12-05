@@ -1,6 +1,7 @@
 .container {
   container-type: inline-size;
   margin-bottom: 3rem;
+  margin-top: 1.5rem;
 
   @media (max-width: 764px) {
     margin-bottom: 1rem;

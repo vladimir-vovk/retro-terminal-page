@@ -2,6 +2,8 @@ import RSS, { FeedOptions } from 'rss'
 import { BLOG_TITLE as title, BLOG_DESCRIPTION as description, BLOG_URL } from '@/blog/constants'
 import { getBlogPosts } from '@/blog/utils'
 
+export const dynamic = 'force-static'
+
 export const GET = async () => {
   const feed = new RSS({
     title,

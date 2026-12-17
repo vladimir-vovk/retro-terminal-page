@@ -1,4 +1,4 @@
-import { ReactElement } from 'react'
+import { ReactElement, ReactNode } from 'react'
 import './styles.css'
 import { Metadata } from 'next'
 import { BLOG_DESCRIPTION as description, BLOG_TITLE as title } from '@/blog/constants'
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 }
 
 type Props = {
-  children: ReactElement
+  children: ReactNode
 }
 
 export default function BlogRootLayout({ children }: Props) {

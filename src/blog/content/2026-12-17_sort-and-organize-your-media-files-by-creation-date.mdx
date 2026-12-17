@@ -1,0 +1,30 @@
+---
+slug: 'sort-and-organize-your-media-files-by-creation-date'
+title: 'Sort and Organize Your Media Files by Creation Date'
+desc: "I recently found several folders of media files from my old phones and cameras that I wanted to sort but still didn't. All these folders contain thousands of media files with names that make no sense to me.\n\n I decided I need a script to group these files into folders and rename them by the creation date. This way, it will be much easier to manage them."
+createdAt: '2026-12-17'
+coverImage: '/images/2026-12-17/cover.webp'
+coverAlt: 'Organizing photos'
+---
+
+I recently found several folders of media files from my old phones and cameras that I wanted to sort but still didn't. All these folders contain thousands of media files with names that make no sense to me.
+
+I decided I need a script to group these files into folders and rename them by the creation date. This way, it will be much easier to manage them.
+
+Meet [sortpics](https://github.com/vladimir-vovk/sortpics), a command-line Node.js script that groups and sorts media files by the creation date. It recursively walks the specified directory, reads files' media metadata, and groups them by creation date. The script will create a new folder (beside the source folder) and copy sorted files there. Files with the same creation date are grouped into folders. You could also group files by month (instead of day by default) using the `--group-by-month` parameter.
+
+![sortpics demo](/images/2026-12-17/demo.webp)
+
+### Usage
+
+1. Install [Node.js](https://nodejs.org/en/download/package-manager) or [Bun.sh](https://bun.sh/docs/installation).
+2. Open the `Terminal` in a folder that contains the folder you want to sort.
+3. Run `npx sortpics <folder-to-sort>` or `bunx sortpics <folder-to-sort>`.
+
+![sortpics usage](/images/2026-12-17/usage.webp)
+
+I hope it helps to keep your media files clean and organized! 🎉
+
+### Credits
+
+Photo by <a href="https://unsplash.com/@tjalondo?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Robert Tjalondo</a> on <a href="https://unsplash.com/photos/person-holding-photos-on-brown-wooden-table-I7mwxvPi0bA?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>.

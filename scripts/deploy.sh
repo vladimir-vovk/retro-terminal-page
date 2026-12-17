@@ -23,6 +23,9 @@ if [ $should_rebuild == 1 ]; then
     echo ""
 
     pnpm build
+    mv ./dist/blog/rss ./dist/blog/rss.xml
+    mkdir ./dist/blog/rss
+    mv ./dist/blog/rss.xml ./dist/blog/rss
     build_status=$?
 else
     build_status=0

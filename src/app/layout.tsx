@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import './globals.css'
 import Metrika from '@/analytics/Metrika'
+import { Suspense } from 'react'
 
 export const metadata: Metadata = {
   title: 'Vladimir Vovk - Personal Page',
@@ -33,7 +34,9 @@ export default function RootLayout({
     <html lang="en">
       <body>
         {children}
-        <Metrika />
+        <Suspense>
+          <Metrika />
+        </Suspense>
       </body>
     </html>
   )
